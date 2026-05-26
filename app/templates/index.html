@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Controle de Luzes</title>
+</head>
+<body>
+    <main class="app">
+        <section class="panel">
+            <header class="hero">
+                <div>
+                    <span class="eyebrow">Automação Residencial</span>
+                    <h1>Controle de Luzes</h1>
+                    <p>Acione as luzes da casa de forma simples e rápida.</p>
+                </div>
+            </header>
+
+            <section class="rooms">
+
+                <article class="room-card quarto">
+                    <div class="room-info">
+                        <h2>Quarto</h2>
+                        <p>Controle da iluminação do quarto</p>
+                    </div>
+
+                    <div class="room-actions">
+                        <button class="btn on-btn" id="quarto-on" onclick="acionarLuz('quarto', 'on')">Ligar</button>
+                        <button class="btn off-btn" id="quarto-off" onclick="acionarLuz('quarto', 'off')">Desligar</button>
+                    </div>
+                </article>
+
+                <article class="room-card sala">
+                    <div class="room-info">
+                        <h2>Sala</h2>
+                        <p>Controle da iluminação da sala</p>
+                    </div>
+
+                    <div class="room-actions">
+                        <button class="btn on-btn" id="sala-on" onclick="acionarLuz('sala', 'on')">Ligar</button>
+                        <button class="btn off-btn" id="sala-off" onclick="acionarLuz('sala', 'off')">Desligar</button>
+                    </div>
+                </article>
+
+                <article class="room-card cozinha">
+                    <div class="room-info">
+                        <h2>Cozinha</h2>
+                        <p>Controle da iluminação da cozinha</p>
+                    </div>
+
+                    <div class="room-actions">
+                        <button class="btn on-btn" id="cozinha-on" onclick="acionarLuz('cozinha', 'on')">Ligar</button>
+                        <button class="btn off-btn" id="cozinha-off" onclick="acionarLuz('cozinha', 'off')">Desligar</button>
+                    </div>
+                </article>
+
+            </section>
+
+            <section class="status-card">
+                <h3>Status do Sistema</h3>
+                <p id="status">Aguardando ação...</p>
+            </section>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
